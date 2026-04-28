@@ -1,0 +1,11 @@
+[路径配置]
+PDF输出路径=/Users/wills/AIClaw-Output/Hermes/url2pdf/Results
+Edge书签目录=/Users/wills/.hermes/workspace/url2pdf/input/bookmarks/Edge
+Safari书签目录=/Users/wills/.hermes/workspace/url2pdf/input/bookmarks/Safari
+处理记录路径=/Users/wills/AIClaw-Output/Hermes/url2pdf/书签处理结果/处理记录.md
+历史书签目录=/Users/wills/AIClaw-Output/Hermes/url2pdf/书签处理结果/历史书签
+
+[处理配置]
+单URL超时秒数=300
+最大并发数=1
+重试次数=3

@@ -1,0 +1,7 @@
+url2pdf/
+__pycache__/
+*.pyc
+.DS_Store
+output/
+.claude/
+input/bookmarks/Edge/edge_bookmarks_*

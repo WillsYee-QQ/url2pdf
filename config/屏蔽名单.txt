@@ -1,0 +1,16 @@
+# URL2PDF 屏蔽名单
+# 格式：URL|屏蔽因素|最大尝试次数
+# 说明：URL可以是完整地址或域名前缀，最大尝试次数为0表示不重试
+
+# 示例（请根据实际需要修改）：
+# http://example-malicious.com|恶意网站|0
+# http://example-gov.cn|政府敏感网站|0
+# http://example-blocked.com|严防爬虫网站|3
+
+# === 测试发现问题URL ===
+weibo.com|需登录验证，无法自动化处理|0
+store.steampowered.com|国外网站，响应慢，超时严重|0
+gamersky.com|游戏类网站，内容过大，超时|0
+v.qq.com|视频网站，资源加载过大，超时|0
+beijing.gov.cn|Edge转换超时，响应慢|0
+xiachufang.com|内容加载超时|0
